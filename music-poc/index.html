@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essentia.js Music POC</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Music Insights (POC)</h1>
+      <p>
+        Drop an audio file to estimate genre, BPM, tempo, energy, mood,
+        gender, ballad, language.
+      </p>
+    </header>
+
+    <main>
+      <section id="uploader" class="card">
+        <div id="drop-area" class="drop-area">
+          <input id="file-input" type="file" accept="audio/*" />
+          <p>Drag & drop an audio file here or click to select</p>
+        </div>
+        <div id="status" class="status">Idle</div>
+      </section>
+
+      <section id="results" class="card">
+        <h2>Results</h2>
+        <ul id="results-list"></ul>
+      </section>
+    </main>
+
+    <script src="./vendor/tf.min.3.5.0.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
